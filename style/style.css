@@ -111,6 +111,12 @@
     border-radius: 5px;
     border: 1px solid #000000;
 }
+.btn_event{
+    border-radius: 35px;
+    border-color: #01751a;
+    background-color: #0ba84a;
+    box-shadow: 2px 4px black;
+}
 .btn-volta{
     border: black 3px double;
     padding: 8px 15px;
@@ -1186,29 +1192,57 @@ body.tema-claro .aba-evento.ativa {
     overflow-wrap: anywhere;
 }
 .marcador-verde {
-    background-color: #00bf63;
+    background-color: #00bf63 !important;
     width: 10px;
     height: 10px;
     border-radius: 100%;
-    border: 1px solid #00bf63;
+    border: 1px solid #007a3d !important;
+    box-shadow: 0 0 0 1px #ffffff;
     justify-self: end;
     align-self: start;
 }
 .marcador-vermelho {
-    background-color: #ff0000;
+    background-color: #ff0000 !important;
     width: 10px;
     height: 10px;
     border-radius: 100%;
-    border: 1px solid #ff0000;
+    border: 1px solid #8d0000 !important;
+    box-shadow: 0 0 0 1px #ffffff;
     justify-self: end;
     align-self: start;
 }
-#janela-evento_1{
+.marcador-amarelo {
+    background-color: #ffeb3b !important;
+    width: 12px;
+    height: 12px;
+    border-radius: 100%;
+    border: 2px solid #8a7300 !important;
+    box-shadow: 0 0 0 1px #ffffff;
+    justify-self: end;
+    align-self: start;
+}
+.marcador-azul {
+    background-color: #1e90ff !important;
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    border: 1px solid #004c99 !important;
+    box-shadow: 0 0 0 1px #ffffff;
+    justify-self: end;
+    align-self: start;
+}
+#janela-evento_fora_1,
+#janela-evento_fora_2,
+#janela-evento_fora_3,
+#janela-evento_interno_1,
+#janela-evento_interno_2,
+#janela-evento_interno_3,
+[id^="janela-evento_feriado_"]{
     position: fixed;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background: white;
+    background: #00bf63;
     color: black;
     padding: 20px;
     border: 2px solid black;
@@ -1216,24 +1250,34 @@ body.tema-claro .aba-evento.ativa {
     z-index: 9999;
 }
 
-#janela-evento_1[hidden] {
+#janela-evento_fora_1[hidden],
+#janela-evento_fora_2[hidden],
+#janela-evento_fora_3[hidden],
+#janela-evento_interno_1[hidden],
+#janela-evento_interno_2[hidden],
+#janela-evento_interno_3[hidden],
+[id^="janela-evento_feriado_"][hidden]{
     display: none;
 }
-#janela-evento_2{
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    background: white;
-    color: black;
-    padding: 20px;
-    border: 2px solid black;
-    border-radius: 10px;
-    z-index: 9999;
+.obes{
+    margin-left: 110px;
+    max-width: 600px;
+    width: 100%;
+    min-width: 400px;
 }
-
-#janela-evento_2[hidden] {
-    display: none;
+.obes .summary{
+    margin-top: 10px;
+}
+.info-main{
+    box-sizing: border-box;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.6)),
+    url(../documento_de_imagem.img/faicha_de_aviso.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /*Resposividade Para Celular*/
@@ -1667,6 +1711,15 @@ body.tema-claro .aba-evento.ativa {
     width: 100%;
     box-shadow: 2px 4px black;
     margin-bottom: 5px;
+    }
+    .obes{
+    margin-left: 0px;
+    max-width: none;
+    width: 100%;
+    min-width: 0px;
+    }
+    .obes .summary{
+    margin-top: 10px;
     }
 }
 
