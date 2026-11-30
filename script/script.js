@@ -265,17 +265,123 @@ botoes.forEach(botao => {
     });
 
 });
-function mostrarEvento_1() {
-    document.getElementById("janela-evento_1").hidden = false;
+function mostrarEvento_fora_1() { 
+    document.getElementById("janela-evento_fora_1").hidden = false; 
 }
-
-function fecharEvento_1() {
-    document.getElementById("janela-evento_1").hidden = true;
+function fecharEvento_fora_1() { 
+    document.getElementById("janela-evento_fora_1").hidden = true; 
 }
-function mostrarEvento_2() {
-    document.getElementById("janela-evento_2").hidden = false;
+function mostrarEvento_fora_2() {
+    document.getElementById("janela-evento_fora_2").hidden = false; 
 }
-
-function fecharEvento_2() {
-    document.getElementById("janela-evento_2").hidden = true;
+function fecharEvento_fora_2() { 
+    document.getElementById("janela-evento_fora_2").hidden = true; 
+}
+function mostrarEvento_fora_3() { 
+    document.getElementById("janela-evento_fora_3").hidden = false; 
+}
+function fecharEvento_fora_3() { 
+    document.getElementById("janela-evento_fora_3").hidden = true; 
+}
+function mostrarEvento_interno_1() { 
+    document.getElementById("janela-evento_interno_1").hidden = false; 
+}
+function fecharEvento_interno_1() { 
+    document.getElementById("janela-evento_interno_1").hidden = true; 
+}
+function mostrarEvento_interno_2() { 
+    document.getElementById("janela-evento_interno_2").hidden = false; 
+}
+function fecharEvento_interno_2() { 
+    document.getElementById("janela-evento_interno_2").hidden = true; 
+}
+function mostrarEvento_interno_3() { 
+    document.getElementById("janela-evento_interno_3").hidden = false; 
+}
+function fecharEvento_interno_3() { 
+    document.getElementById("janela-evento_interno_3").hidden = true; 
+}
+function mostrarEvento_feriado_1() { 
+    document.getElementById("janela-evento_feriado_1").hidden = false; 
+}
+function fecharEvento_feriado_1() { 
+    document.getElementById("janela-evento_feriado_1").hidden = true; 
+}
+function mostrarEvento_feriado_2() { 
+    document.getElementById("janela-evento_feriado_2").hidden = false;
+}
+function fecharEvento_feriado_2() { 
+    document.getElementById("janela-evento_feriado_2").hidden = true; 
+}
+function mostrarEvento_feriado_3() { 
+    document.getElementById("janela-evento_feriado_3").hidden = false; 
+}
+function fecharEvento_feriado_3() { 
+    document.getElementById("janela-evento_feriado_3").hidden = true; 
+}
+function mostrarEvento_feriado_4() { 
+    document.getElementById("janela-evento_feriado_4").hidden = false; 
+}
+function fecharEvento_feriado_4() { 
+    document.getElementById("janela-evento_feriado_4").hidden = true; 
+}
+function mostrarEvento_feriado_5() { 
+    document.getElementById("janela-evento_feriado_5").hidden = false; 
+}
+function fecharEvento_feriado_5() { 
+    document.getElementById("janela-evento_feriado_5").hidden = true; 
+}
+function mostrarEvento_feriado_6() { 
+    document.getElementById("janela-evento_feriado_6").hidden = false; 
+}
+function fecharEvento_feriado_6() { 
+    document.getElementById("janela-evento_feriado_6").hidden = true; 
+}
+function mostrarEvento_feriado_7() { 
+    document.getElementById("janela-evento_feriado_7").hidden = false; 
+}
+function fecharEvento_feriado_7() { 
+    document.getElementById("janela-evento_feriado_7").hidden = true; 
+}
+function mostrarEvento_feriado_8() { 
+    document.getElementById("janela-evento_feriado_8").hidden = false; 
+}
+function fecharEvento_feriado_8() { 
+    document.getElementById("janela-evento_feriado_8").hidden = true; 
+}
+function mostrarEvento_feriado_9() { 
+    document.getElementById("janela-evento_feriado_9").hidden = false; 
+}
+function fecharEvento_feriado_9() { 
+    document.getElementById("janela-evento_feriado_9").hidden = true; 
+}
+function mostrarEvento_feriado_10() { 
+    document.getElementById("janela-evento_feriado_10").hidden = false; 
+}
+function fecharEvento_feriado_10() { 
+    document.getElementById("janela-evento_feriado_10").hidden = true; 
+}
+function mostrarEvento_feriado_11() { 
+    document.getElementById("janela-evento_feriado_11").hidden = false; 
+}
+function fecharEvento_feriado_11() { 
+    document.getElementById("janela-evento_feriado_11").hidden = true; 
+}
+function mostrarEvento_feriado_12() { 
+    document.getElementById("janela-evento_feriado_12").hidden = false; 
+}
+function fecharEvento_feriado_12() { 
+    document.getElementById("janela-evento_feriado_12").hidden = true; 
+}
+function mostrarEvento_feriado_13() { 
+    document.getElementById("janela-evento_feriado_13").hidden = false; 
+}
+function fecharEvento_feriado_13() { 
+    document.getElementById("janela-evento_feriado_13").hidden = true; 
+}
+function mostrarEvento_feriado_14() { 
+    document.getElementById("janela-evento_feriado_14").hidden = false; 
+}
+function fecharEvento_feriado_14() { 
+    document.getElementById("janela-evento_feriado_14").hidden = true; 
 }
