@@ -963,7 +963,8 @@ body.tema-escuro .mes {
 }
 body.tema-escuro .caixa-1,
 body.tema-escuro .caixa-2,
-body.tema-escuro .caixa-3 {
+body.tema-escuro .caixa-3,
+body.tema-escuro .caixa {
     background-color: #242424;
     border-color: #ffd700;
 }
@@ -995,7 +996,8 @@ body.tema-cinza .mes {
 }
 body.tema-cinza .caixa-1,
 body.tema-cinza .caixa-2,
-body.tema-cinza .caixa-3 {
+body.tema-cinza .caixa-3,
+body.tema-cinza .caixa {
     background-color: #494848;
     border-color: #333333;
 }
@@ -1030,7 +1032,8 @@ body.tema-claro .mes{
 }
 body.tema-claro .caixa-1,
 body.tema-claro .caixa-2,
-body.tema-claro .caixa-3 {
+body.tema-claro .caixa-3,
+body.tema-claro .caixa {
     background-color: #00bf63;
     border-color: #01751a;
 }
@@ -1132,6 +1135,15 @@ body.tema-claro .aba-evento.ativa {
     max-width: 550px;
     margin: 0;
     box-sizing: border-box;
+}
+.caixa{
+    background-color: #00bf63;
+    border: 3px solid #01751a;
+    box-shadow: 3px 4px black;
+    width: 100%;
+    max-width: 550px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
 }
 .caixa-1{
     background-color: #00bf63;
@@ -1786,5 +1798,76 @@ body.tema-claro .aba-evento.ativa {
     .pagina-funcionarios .usuario-icon{
         width: 40px;
         height: 40px;
+    }
+}
+
+.pagina-horarios .info_h,
+.pagina-horarios .regular{
+    min-width: 0;
+    max-width: 100%;
+}
+.pagina-horarios .regular > table{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    border-spacing: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+.pagina-horarios .regular > table.turmas{
+    height: 510px;
+}
+.pagina-horarios .regular > table th,
+.pagina-horarios .regular > table td{
+    box-sizing: border-box;
+    width: auto;
+    max-width: none;
+    height: auto;
+    padding: clamp(6px, 0.8vw, 10px);
+    overflow-wrap: anywhere;
+    vertical-align: middle;
+    text-align: center;
+}
+.pagina-horarios .turmas th:first-child{
+    width: 10%;
+}
+
+@media (max-width: 900px){
+    .pagina-horarios .summary{
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        max-height: none;
+        min-height: 40px;
+        padding: 8px 14px;
+        overflow-wrap: anywhere;
+    }
+    .pagina-horarios .regular{
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+    .pagina-horarios .regular > table.turmas{
+        min-width: 800px;
+        height: auto;
+    }
+    .pagina-horarios .regular > table:not(.turmas){
+        min-width: 480px;
+    }
+    .pagina-horarios .turmas th,
+    .pagina-horarios .turmas td{
+        max-height: none;
+        padding: 8px;
+    }
+    .pagina-horarios .turmas th:first-child,
+    .pagina-horarios .turmas td:first-child{
+        position: sticky;
+        left: 0;
+        z-index: 1;
+        background-color: #d6f5e1;
+    }
+    .pagina-horarios .turmas tr:first-child th:first-child{
+        z-index: 2;
     }
 }
