@@ -696,8 +696,12 @@ tr.profição, .profição td{
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 30px;
-    height: 30px;   
+    max-width: 375px;
+    width: 100%;
+    min-width: 30px;
+    max-height: 50px;
+    height: 100%;
+    min-height: 30px;   
     padding: 0 12px;
     border-radius: 10px;
 }
@@ -712,6 +716,12 @@ tr.profição, .profição td{
     font-weight: bold;
 }
 .perfil{
+    background-color: transparent;
+    border-radius: transparent;
+    border: transparent;
+    border-radius: 10px;
+}
+.perfil[open] {
     background-color: #0ba84a;
     border-radius: 10px;
     width: 300px;
@@ -721,6 +731,27 @@ tr.profição, .profição td{
     align-items: center;    
     box-shadow: 3px 4px black;
 }
+.perfil .summary_2{
+    border-radius: 35px;
+    background-color: #00bf63;
+    height: 60px;
+    width: 300px;
+    box-shadow: 2px 4px black;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.perfil[open] .summary_2{
+    border-radius: 35px;
+    background-color: #00bf63;
+    height: 60px;
+    width: 300px;
+    box-shadow: 0px 0px 0px 0px black;
+    margin-bottom: 5px;
+    border-radius: 10px 10px 0px 0px;
+    margin-top: 20px;
+}
+
 .perfil_1{
     background-color: #0ba84a;
     border-radius: 10px;
@@ -773,6 +804,33 @@ tr.profição, .profição td{
     box-shadow: 2px 4px black;
 }
 .perfil_3[open] .summary_4{
+    justify-self: start;
+    box-shadow: 0px 1px 2px 2px black;
+} 
+.perfil_4{
+    background-color: transparent;
+    border-radius: transparent;
+    border: transparent;
+}
+.perfil_4[open] {
+    background-color: #0ba84a;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    min-width: 100px;
+    max-height: 1200px;
+    height: auto;
+    min-height: 10px;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;    
+    box-shadow: 3px 4px black;
+}
+.perfil_4 .summary_5{
+    justify-self: end;
+    box-shadow: 2px 4px black;
+}
+.perfil_4[open] .summary_5{
     justify-self: start;
     box-shadow: 0px 1px 2px 2px black;
 } 
@@ -1400,6 +1458,27 @@ body.tema-claro .aba-evento.ativa {
 .pagina-horarios .turmas th:first-child{
     width: 10%;
 }
+.rodape{
+    background-color: #00bf63;
+    border: 3px solid #01751a;
+    box-shadow: 2px 4px black;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.rodape .texto{
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
 /*Resposividade Para Celular*/
 @media (max-width: 480px){
     body#login .bec_1{
@@ -1950,6 +2029,21 @@ body.tema-claro .aba-evento.ativa {
     .pagina-funcionarios .usuario-icon{
         width: 40px;
         height: 40px;
+    }
+}
+
+@media (min-height: 500px){
+    body#pag{
+        display: flex;
+        flex-direction: column;
+        min-height: calc(100vh - 16px);
+        box-sizing: border-box;
+    }
+    body#pag > .conjunto1_4{
+        flex: 1 0 auto;
+    }
+    body#pag > .rodape{
+        margin-top: auto;
     }
 }
 @media (max-width: 600px){
