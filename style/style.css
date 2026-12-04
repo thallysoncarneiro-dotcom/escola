@@ -472,18 +472,6 @@ body#login .bec_3{
     align-items: center;
     justify-content: center;
 }
-@media (max-width: 480px){
-    body#login .bec_1{
-        min-height: 0;
-        padding: 18px 12px;
-    }
-    body#login .bec_2,
-    body#login .bec_3{
-        min-height: 180px;
-        height: auto;
-        padding: 18px 12px;
-    }
-}
 
 /* CONFIGURAÇÃO DAS IMAGEN*/
 .img1{
@@ -702,6 +690,16 @@ tr.profição, .profição td{
     padding: 0 12px;
     border-radius: 10px;
     margin: 5px;
+}
+.summary_5{
+    background-color: #00bf63;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;   
+    padding: 0 12px;
+    border-radius: 10px;
 }
 .espaço{
     margin: 5px 0;
@@ -1169,17 +1167,6 @@ body.tema-claro .aba-evento.ativa {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 15px;
 }   
-@media (max-width: 900px){
-    .meses{
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 600px){
-    .meses{
-        grid-template-columns: minmax(0, 1fr);
-    }
-}
 .mes table{
     width: 100%;
     border-collapse: collapse;
@@ -1383,9 +1370,48 @@ body.tema-claro .aba-evento.ativa {
     background-position: center;
     background-repeat: no-repeat;
 }
-
+.pagina-horarios .info_h,
+.pagina-horarios .regular{
+    min-width: 0;
+    max-width: 100%;
+}
+.pagina-horarios .regular > table{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    border-spacing: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+.pagina-horarios .regular > table.turmas{
+    height: 510px;
+}
+.pagina-horarios .regular > table th,
+.pagina-horarios .regular > table td{
+    box-sizing: border-box;
+    width: auto;
+    max-width: none;
+    height: auto;
+    padding: clamp(6px, 0.8vw, 10px);
+    overflow-wrap: anywhere;
+    vertical-align: middle;
+    text-align: center;
+}
+.pagina-horarios .turmas th:first-child{
+    width: 10%;
+}
 /*Resposividade Para Celular*/
 @media (max-width: 480px){
+    body#login .bec_1{
+        min-height: 0;
+        padding: 18px 12px;
+    }
+    body#login .bec_2,
+    body#login .bec_3{
+        min-height: 180px;
+        height: auto;
+        padding: 18px 12px;
+    }
     .apre3{
         width: 100%;
         max-width: 100%;
@@ -1482,6 +1508,37 @@ body.tema-claro .aba-evento.ativa {
         text-align: center;
         margin: 0;
         font-size: clamp(16px, 5vw, 24px);
+    }
+    body:has(table.alimentos) .apre2{
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        grid-template-columns: 44px minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 6px;
+        padding: 8px;
+    }
+    body:has(table.alimentos) .apre2 .logo{
+        width: 42px;
+        height: 42px;
+    }
+    body:has(table.alimentos) .apre2 .title{
+        min-width: 0;
+        font-size: clamp(16px, 4.7vw, 21px);
+        line-height: 1.15;
+        overflow-wrap: anywhere;
+    }
+    body:has(table.alimentos) .apre2 .conjunto1_1{
+        min-width: 0;
+        gap: 6px;
+    }
+    body:has(table.alimentos) .apre2 .btn-volta{
+        padding: 6px 8px;
+        white-space: nowrap;
+    }
+    body:has(table.alimentos) .apre2 .usuario-icon{
+        width: 40px;
+        height: 40px;
     }
     .linha{
         margin: 25px 0;
@@ -1825,8 +1882,81 @@ body.tema-claro .aba-evento.ativa {
     .obes .summary{
     margin-top: 10px;
     }
+     .pagina-data .apre2{
+        grid-template-columns: 40px minmax(0, 1fr) auto;
+        gap: 6px;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+    .pagina-data .apre2 .logo{
+        width: 40px;
+        height: 40px;
+    }
+    .pagina-data .apre2 .title{
+        min-width: 0;
+        font-size: clamp(15px, 4.5vw, 20px);
+        line-height: 1.15;
+        overflow-wrap: anywhere;
+    }
+    .pagina-data .apre2 .conjunto1_1{
+        min-width: 0;
+        gap: 6px;
+    }
+    .pagina-data .apre2 .btn-volta{
+        padding: 6px 8px;
+        white-space: nowrap;
+    }
+    body:has(table.alimentos) .regular{
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 0 8px 12px;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+    table.alimentos{
+        width: 760px;
+        min-width: 760px;
+        max-width: none;
+        table-layout: fixed;
+    }
+    table.alimentos tr > :first-child{
+        width: 100px;
+    }
+    table.alimentos th,
+    table.alimentos td{
+        box-sizing: border-box;
+        max-width: none;
+        padding: 8px;
+        overflow-wrap: break-word;
+        word-break: normal;
+        vertical-align: top;
+        line-height: 1.4;
+    }
+    .pagina-funcionarios .apre2{
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 6px;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+    .pagina-funcionarios .conjunto1_1{
+        gap: 6px;
+    }
+    .pagina-funcionarios .btn-volta{
+        padding: 6px 8px;
+        white-space: nowrap;
+    }
+    .pagina-funcionarios .usuario-icon{
+        width: 40px;
+        height: 40px;
+    }
 }
-
+@media (max-width: 600px){
+    .meses{
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
 @media (max-width: 1050px){
     .pagina-funcionarios .conjunto_2{
         grid-template-columns: minmax(0, 1fr);
@@ -1872,59 +2002,10 @@ body.tema-claro .aba-evento.ativa {
         overflow-wrap: anywhere;
     }
 }
-
-@media (max-width: 480px){
-    .pagina-funcionarios .apre2{
-        grid-template-columns: auto minmax(0, 1fr) auto;
-        gap: 6px;
-        padding: 8px;
-        box-sizing: border-box;
-    }
-    .pagina-funcionarios .conjunto1_1{
-        gap: 6px;
-    }
-    .pagina-funcionarios .btn-volta{
-        padding: 6px 8px;
-        white-space: nowrap;
-    }
-    .pagina-funcionarios .usuario-icon{
-        width: 40px;
-        height: 40px;
-    }
-}
-
-.pagina-horarios .info_h,
-.pagina-horarios .regular{
-    min-width: 0;
-    max-width: 100%;
-}
-.pagina-horarios .regular > table{
-    box-sizing: border-box;
-    width: 100%;
-    max-width: none;
-    border-spacing: 0;
-    border-collapse: collapse;
-    table-layout: fixed;
-}
-.pagina-horarios .regular > table.turmas{
-    height: 510px;
-}
-.pagina-horarios .regular > table th,
-.pagina-horarios .regular > table td{
-    box-sizing: border-box;
-    width: auto;
-    max-width: none;
-    height: auto;
-    padding: clamp(6px, 0.8vw, 10px);
-    overflow-wrap: anywhere;
-    vertical-align: middle;
-    text-align: center;
-}
-.pagina-horarios .turmas th:first-child{
-    width: 10%;
-}
-
 @media (max-width: 900px){
+    .meses{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
     .pagina-horarios .summary{
         box-sizing: border-box;
         width: 100%;
@@ -1962,9 +2043,6 @@ body.tema-claro .aba-evento.ativa {
     .pagina-horarios .turmas tr:first-child th:first-child{
         z-index: 2;
     }
-}
-
-@media (max-width: 900px){
     .pagina-data .conjunto1_4{
         grid-template-columns: minmax(0, 1fr);
         gap: 12px;
@@ -2010,32 +2088,5 @@ body.tema-claro .aba-evento.ativa {
         padding: 8px 12px;
         box-sizing: border-box;
         overflow-wrap: anywhere;
-    }
-}
-
-@media (max-width: 480px){
-    .pagina-data .apre2{
-        grid-template-columns: 40px minmax(0, 1fr) auto;
-        gap: 6px;
-        padding: 8px;
-        box-sizing: border-box;
-    }
-    .pagina-data .apre2 .logo{
-        width: 40px;
-        height: 40px;
-    }
-    .pagina-data .apre2 .title{
-        min-width: 0;
-        font-size: clamp(15px, 4.5vw, 20px);
-        line-height: 1.15;
-        overflow-wrap: anywhere;
-    }
-    .pagina-data .apre2 .conjunto1_1{
-        min-width: 0;
-        gap: 6px;
-    }
-    .pagina-data .apre2 .btn-volta{
-        padding: 6px 8px;
-        white-space: nowrap;
     }
 }
