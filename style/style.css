@@ -789,7 +789,7 @@ tr.profição, .profição td{
     background-color: #0ba84a;
     border-radius: 10px;
     max-width: 400px;
-    width: 100%;
+    width: auto;
     min-width: 100px;
     max-height: 1200px;
     height: auto;
@@ -811,29 +811,32 @@ tr.profição, .profição td{
     background-color: transparent;
     border-radius: transparent;
     border: transparent;
+    width: 400px;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 110px;
+    margin: 20px auto 0;
+    box-sizing: border-box;
 }
 .perfil_4[open] {
     background-color: #0ba84a;
     border-radius: 10px;
-    max-width: 400px;
-    width: 100%;
-    min-width: 100px;
     max-height: 1200px;
     height: auto;
-    min-height: 10px;
-    margin-top: 20px;
+    min-height: 110px;
     justify-content: center;
     align-items: center;    
     box-shadow: 3px 4px black;
 }
 .perfil_4 .summary_5{
-    justify-self: end;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    height: auto;
+    min-height: 40px;
+    box-sizing: border-box;
     box-shadow: 2px 4px black;
 }
-.perfil_4[open] .summary_5{
-    justify-self: start;
-    box-shadow: 0px 1px 2px 2px black;
-} 
 .indicador{
     position: relative;
     right: 110px;
@@ -1459,9 +1462,6 @@ body.tema-claro .aba-evento.ativa {
     width: 10%;
 }
 .rodape{
-    background-color: #00bf63;
-    border: 3px solid #01751a;
-    box-shadow: 2px 4px black;
     width: 100%;
     max-width: 100%;
     min-width: 0;
@@ -1469,15 +1469,23 @@ body.tema-claro .aba-evento.ativa {
     padding: 10px 20px;
     box-sizing: border-box;
     border-radius: 10px;
+    justify-content: end;
+    align-items: center;
 }
-.rodape .texto{
+.rodape .rodap§{
+    background-color: #00bf63;
+    border: 3px solid #01751a;
+    box-shadow: 2px 4px black;
+    text-align: center;
     width: 100%;
     max-width: 100%;
     min-width: 0;
     height: auto;
     padding: 10px 20px;
     box-sizing: border-box;
-    text-align: center;
+    border-radius: 10px;
+    justify-self: center;
+    align-self: center;
 }
 /*Resposividade Para Celular*/
 @media (max-width: 480px){
@@ -1851,6 +1859,7 @@ body.tema-claro .aba-evento.ativa {
     .conjunto1_4{
         grid-template-columns: minmax(0, 1fr);
         gap: 12px;
+        align-content: start;
     }
     .conjunto1_4 > details{
         width: 100%;
@@ -1888,8 +1897,32 @@ body.tema-claro .aba-evento.ativa {
         min-height: 0;
         margin-top: 0;
     }
+    .perfil[open]{
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        margin-top: 0;
+    }
+    .perfil .summary_2,
+    .perfil[open] .summary_2{
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 0;
+    }
     .perfil_1{
         margin-top: 0;
+    }
+    .perfil_1 > ul{
+        margin: 8px 0;
+        padding: 0 12px;
+        list-style: none;
+    }
+    .perfil_2{
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 10px 0;
+        box-sizing: border-box;
     }
     .perfil-container > .edit-perfil-form:not([hidden]){
         justify-self: center;
@@ -1899,6 +1932,9 @@ body.tema-claro .aba-evento.ativa {
     .perfil_3[open]{
         min-width: 0;
         max-width: 100%;
+        display: block;
+        padding: 8px;
+        box-sizing: border-box;
     }
     .edit-perfil-btn{
         position: static;
@@ -1917,20 +1953,21 @@ body.tema-claro .aba-evento.ativa {
     }
     .logout-link{
         position: static;
-        display: block;
+        display: inline-block;
         width: max-content;
-        justify-self: start;
-        align-self: flex-start;
-        margin: 10px 0;
+        margin: 8px 0 4px;
     }
     .logout-btn{
         position: static;
-        display: block;
-        margin: 4px 0;
+        display: inline-block;
+        margin: 8px 8px 4px 0;
     }
     .modo{
         grid-template-columns: minmax(0, 1fr);
         gap: 8px;
+        width: 100%;
+        margin: 8px 0;
+        box-sizing: border-box;
     }
     .modo .texto{
         max-width: none;
@@ -2182,5 +2219,28 @@ body.tema-claro .aba-evento.ativa {
         padding: 8px 12px;
         box-sizing: border-box;
         overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 480px){
+    body#pag .rodape .perfil_4,
+    body#pag .rodape .perfil_4[open]{
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin-top: 10px;
+        box-sizing: border-box;
+    }
+    body#pag .rodape .summary_5{
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 40px;
+        box-sizing: border-box;
+    }
+    body#pag .rodape .perfil_4 > .texto{
+        margin: 8px 0 0;
+        padding: 8px 12px;
     }
 }
